@@ -1,0 +1,1 @@
+C:\Users\ikord\Desktop\rust_kno9535\wallet_v2\target\debug\wallet_v2.exe: C:\Users\ikord\Desktop\rust_kno9535\wallet_v2\src\error.rs C:\Users\ikord\Desktop\rust_kno9535\wallet_v2\src\lib.rs C:\Users\ikord\Desktop\rust_kno9535\wallet_v2\src\main.rs C:\Users\ikord\Desktop\rust_kno9535\wallet_v2\src\transaction.rs C:\Users\ikord\Desktop\rust_kno9535\wallet_v2\src\wallet.rs
